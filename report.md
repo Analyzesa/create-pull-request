@@ -1,6 +1,6 @@
-# ISO Domain Dispute Cases — Generated 2026-09-30
+# ISO Domain Dispute Cases — Generated 2026-12-26
 
-Generated at: 2026-09-30T09:02:42Z
+Generated at: 2026-12-26T09:09:37Z
 Source: WIPO UDRP case index
 
 ## Summary
